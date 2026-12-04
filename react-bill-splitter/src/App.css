@@ -1,0 +1,245 @@
+.splitter-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.splitter-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.splitter-eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.splitter-title {
+  margin: 0;
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+  letter-spacing: -0.02em;
+}
+
+.splitter-subtitle {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.splitter-card {
+  width: 100%;
+  max-width: 860px;
+  background-color: var(--surface);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+  padding: 1.75rem;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1.75rem;
+}
+
+.inputs-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.control-label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-prefix {
+  position: absolute;
+  left: 0.9rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.number-input {
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  border-radius: 0.65rem;
+  border: 1.5px solid var(--border);
+  background-color: #f8fafc;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: right;
+  transition: border-color 0.15s ease;
+}
+
+.number-input.has-prefix {
+  padding-left: 2.25rem;
+}
+
+.number-input[aria-invalid='true'] {
+  border-color: var(--error);
+  background-color: #fff5f5;
+}
+
+.error-text {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--error);
+}
+
+.tip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+.tip-btn {
+  padding: 0.68rem 0.5rem;
+  border-radius: 0.6rem;
+  border: 1.5px solid var(--border);
+  background-color: #f8fafc;
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tip-btn:hover {
+  border-color: var(--accent);
+}
+
+.tip-btn.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.tip-custom-input {
+  padding: 0.65rem 0.6rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Summary Panel */
+.summary-panel {
+  background-color: var(--surface-dark);
+  color: #f8fafc;
+  border-radius: 1rem;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.summary-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.summary-label {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-title {
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.summary-sub {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.summary-amount {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #5eead4;
+  letter-spacing: -0.02em;
+}
+
+.summary-row.highlight {
+  padding-top: 1.15rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.summary-row.highlight .summary-amount {
+  font-size: 2rem;
+}
+
+.summary-warning {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.55rem;
+  background-color: rgba(248, 113, 113, 0.15);
+  color: #fca5a5;
+  font-size: 0.86rem;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 0.65rem;
+  border: none;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.reset-btn:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.reset-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+  .splitter-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+  }
+
+  .tip-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
